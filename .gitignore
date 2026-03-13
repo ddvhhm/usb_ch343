@@ -1,0 +1,42 @@
+# 操作系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器文件
+*.swp
+*~
+*.swo
+*.swn
+*.orig
+
+# IDE文件
+.vscode/
+.idea/
+*.sublime-*
+
+# Altium Designer临时文件
+*.~*
+History/
+__Previews/
+*.PcbLib.*
+*.SchLib.*
+*.PrjPcb.*
+*.SchDoc.*
+*.PcbDoc.*
+
+# 项目输出文件（生产文件除外）
+Project Outputs for */**
+
+# 大型二进制文件（已单独压缩）
+*.rar
+*.zip
+*.7z
+
+# 日志文件
+*.log
+*.tmp
+
+# 备份文件
+*.bak
+*.backup
